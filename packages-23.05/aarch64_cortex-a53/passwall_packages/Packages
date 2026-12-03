@@ -1,0 +1,279 @@
+Package: chinadns-ng
+Version: 2025.08.09-1
+Depends: libc
+License: AGPL-3.0-only
+Section: net
+Architecture: aarch64_cortex-a53
+Installed-Size: 269645
+Filename: chinadns-ng_2025.08.09-1_aarch64_cortex-a53.ipk
+Size: 269703
+SHA256sum: 5496d21e1d786318fc7adab0ba4cb73c744200359d22a8f3907e31b527dc704f
+Description:  ChinaDNS next generation, refactoring with epoll and ipset.
+
+Package: dns2socks
+Version: 2.1-3
+Depends: libc, libpthread
+License: BSD-3-Clause
+Section: net
+Architecture: aarch64_cortex-a53
+Installed-Size: 11191
+Filename: dns2socks_2.1-3_aarch64_cortex-a53.ipk
+Size: 11831
+SHA256sum: f329275edbeb4ce1b68097a833915374758fa38c98154b9acd57e3d12b514105
+Description:  This is a command line utility to resolve DNS requests via
+ a SOCKS tunnel like Tor or a HTTP proxy.
+
+Package: geoview
+Version: 0.2.9-1
+Depends: libc
+License: Apache-2.0
+Section: net
+Architecture: aarch64_cortex-a53
+Installed-Size: 3002977
+Filename: geoview_0.2.9-1_aarch64_cortex-a53.ipk
+Size: 2996695
+SHA256sum: fd923a665ff1e82a52c1f54186958b6f891633d8224a167628d56b31973d6acd
+Description:  geoview is a handy tool to extract useful information from geo* files.
+
+Package: hysteria
+Version: 2.14.0-1
+Depends: libc, ca-bundle
+License: MIT
+Section: net
+Architecture: aarch64_cortex-a53
+Installed-Size: 8568703
+Filename: hysteria_2.14.0-1_aarch64_cortex-a53.ipk
+Size: 8551249
+SHA256sum: 238980fac78e5c55c417fd1aa5b5c4e053f08032c353958078daa73559287a8c
+Description:  Hysteria is a feature-packed network utility optimized for networks
+ of poor quality (e.g. satellite connections, congested public Wi-Fi,
+ connecting from China to servers abroad) powered by a custom version
+ of QUIC protocol.
+
+Package: ipt2socks
+Version: 1.1.4-3
+Depends: libc, libpthread
+License: AGPL-3.0
+Section: net
+Architecture: aarch64_cortex-a53
+Installed-Size: 25402
+Filename: ipt2socks_1.1.4-3_aarch64_cortex-a53.ipk
+Size: 25997
+SHA256sum: 4e9dc9cfa44eb69a9d662ad57d56f1a8ca2b7509d995d31cf571642ca75e5f94
+Description:  Utility for converting iptables (redirect/tproxy) to socks5.
+
+Package: microsocks
+Version: 1.0.5-2
+Depends: libc, libpthread
+License: MIT
+Section: net
+Architecture: aarch64_cortex-a53
+Installed-Size: 6378
+Filename: microsocks_1.0.5-2_aarch64_cortex-a53.ipk
+Size: 7175
+SHA256sum: 7be3cbbcdd088ad5e216d5c0f34fb5920409b3f57aebf4a181466922bfddb459
+Description:  A SOCKS5 service that you can run on your remote boxes to tunnel connections
+ through them, if for some reason SSH doesn't cut it for you.
+ This version supports forwarding rules.
+
+Package: naiveproxy
+Version: 154.0.8037.49-5
+Depends: libc, libatomic1
+License: BSD 3-Clause
+Section: net
+Architecture: aarch64_cortex-a53
+Installed-Size: 3991117
+Filename: naiveproxy_154.0.8037.49-5_aarch64_cortex-a53.ipk
+Size: 3986650
+SHA256sum: ab35c6963cb32e7d1e6d3b54870392ab6982f04ff416ecb5f01883deba34919e
+Description:  NaïveProxy uses Chrome's network stack to camouflage traffic with strong
+ censorship resistance and low detectability. Reusing Chrome's stack also
+ ensures best practices in performance and security.
+
+Package: shadow-tls
+Version: 0.2.25-1
+Depends: libc
+License: MIT
+Section: net
+Architecture: aarch64_cortex-a53
+Installed-Size: 1394764
+Filename: shadow-tls_0.2.25-1_aarch64_cortex-a53.ipk
+Size: 1390906
+SHA256sum: 12bb8d1549ad42c95e217a3a1d6dd1561879f7593a03a5bba9bb43e1d72592af
+Description:  A proxy to expose real tls handshake to the firewall.
+ 
+ It works like trojan but it does not require signing certificate.
+ The firewall will see real tls handshake with valid certificate
+ that you choose.
+
+Package: shadowsocksr-libev-ssr-check
+Version: 2.5.6-13
+Depends: libc, libev, libsodium, libopenssl3, libpthread, libpcre2, libudns, zlib
+License: GPL-3.0
+Section: net
+Architecture: aarch64_cortex-a53
+Installed-Size: 2724
+Filename: shadowsocksr-libev-ssr-check_2.5.6-13_aarch64_cortex-a53.ipk
+Size: 3343
+SHA256sum: e190073011c5c7a9fa3827c3ca780d62fe942defdfd9bb2ceb68fa2f19696b31
+Description:  shadowsocksr-libev ssr-check
+
+Package: shadowsocksr-libev-ssr-local
+Version: 2.5.6-13
+Depends: libc, libev, libsodium, libopenssl3, libpthread, libpcre2, libudns, zlib
+License: GPL-3.0
+Section: net
+Architecture: aarch64_cortex-a53
+Installed-Size: 62959
+Filename: shadowsocksr-libev-ssr-local_2.5.6-13_aarch64_cortex-a53.ipk
+Size: 63515
+SHA256sum: 83ba1dc3b9ac197ae05117385619b27b816e256d4ac419ccb7b55ef0b7027e15
+Description:  shadowsocksr-libev ssr-local
+
+Package: shadowsocksr-libev-ssr-nat
+Version: 2.5.6-13
+Depends: libc, libev, libsodium, libopenssl3, libpthread, libpcre2, libudns, zlib
+License: GPL-3.0
+Section: net
+Architecture: aarch64_cortex-a53
+Installed-Size: 2229
+Filename: shadowsocksr-libev-ssr-nat_2.5.6-13_aarch64_cortex-a53.ipk
+Size: 2991
+SHA256sum: 66497ae8f55e0fba1522fc93a9e4cf3bd543ae0daab30dc9e4d9cdd96009cfbd
+Description:  shadowsocksr-libev ssr-nat
+
+Package: shadowsocksr-libev-ssr-redir
+Version: 2.5.6-13
+Depends: libc, libev, libsodium, libopenssl3, libpthread, libpcre2, libudns, zlib
+License: GPL-3.0
+Section: net
+Architecture: aarch64_cortex-a53
+Installed-Size: 56172
+Filename: shadowsocksr-libev-ssr-redir_2.5.6-13_aarch64_cortex-a53.ipk
+Size: 56808
+SHA256sum: ac19e5c15a3ad5c2d81d3dd3de4254e559a0fdfd531e7e899e46da39f90cbcf8
+Description:  shadowsocksr-libev ssr-redir
+
+Package: shadowsocksr-libev-ssr-server
+Version: 2.5.6-13
+Depends: libc, libev, libsodium, libopenssl3, libpthread, libpcre2, libudns, zlib
+License: GPL-3.0
+Section: net
+Architecture: aarch64_cortex-a53
+Installed-Size: 65917
+Filename: shadowsocksr-libev-ssr-server_2.5.6-13_aarch64_cortex-a53.ipk
+Size: 66547
+SHA256sum: a8e0ce1fc4302cfde03bb5ee1ec3a7cd53a894df023623378fd60d5957ffcd0d
+Description:  shadowsocksr-libev ssr-server
+
+Package: simple-obfs-client
+Version: 0.0.5-3
+Depends: libc, libpthread, libev
+Provides: simple-obfs
+License: GPL-3.0-or-later
+Section: net
+Architecture: aarch64_cortex-a53
+Installed-Size: 31684
+Filename: simple-obfs-client_0.0.5-3_aarch64_cortex-a53.ipk
+Size: 32120
+SHA256sum: 585131cc8eaf7a7f500198101dbfdfae5577738c3399e2b762179bd39119871b
+Description:  Simple-obfs is a simple obfusacting tool, designed as plugin server of shadowsocks.
+
+Package: simple-obfs-server
+Version: 0.0.5-3
+Depends: libc, libpthread, libev
+License: GPL-3.0-or-later
+Section: net
+Architecture: aarch64_cortex-a53
+Installed-Size: 34072
+Filename: simple-obfs-server_0.0.5-3_aarch64_cortex-a53.ipk
+Size: 34620
+SHA256sum: 18315e099cf884509aa001dc8aa0a9ee24ec3bbca4ee0a6b910db0334f8d2f79
+Description:  Simple-obfs is a simple obfusacting tool, designed as plugin server of shadowsocks.
+
+Package: sing-box
+Version: 1.14.7-1
+Depends: libc, ca-bundle, kmod-inet-diag, kmod-netlink-diag, kmod-tun
+License: GPL-3.0-or-later
+Section: net
+Architecture: aarch64_cortex-a53
+Installed-Size: 19613139
+Filename: sing-box_1.14.7-1_aarch64_cortex-a53.ipk
+Size: 19568887
+SHA256sum: 349620530b093b5db21d1fee5632f52268d3844c0d5b539dd8970b6091da5c2f
+Description:  Sing-box is a universal proxy platform which supports hysteria, SOCKS, Shadowsocks,
+ ShadowTLS, Tor, trojan, VLess, VMess, WireGuard and so on.
+
+Package: tcping
+Version: 0.3-1
+Depends: libc
+License: GPL-2.0-only
+Section: net
+Architecture: aarch64_cortex-a53
+Installed-Size: 3723
+Filename: tcping_0.3-1_aarch64_cortex-a53.ipk
+Size: 4301
+SHA256sum: 3f6cf054597fd15a003dce8888979102420cafdf6be98d9f1a04cb431b7853c2
+Description:  tcping measures the latency of a tcp-connection
+
+Package: v2ray-geoip
+Version: 202611260018.1
+Depends: libc
+License: CC-BY-SA-4.0
+Section: net
+Architecture: all
+Installed-Size: 3715698
+Filename: v2ray-geoip_202611260018.1_all.ipk
+Size: 3465521
+SHA256sum: 007c40fa67ca122cf70f4c959c9bd25dd69630f072e3838f1d90cfef19628428
+Description:  GeoIP List for V2Ray
+
+Package: v2ray-geosite
+Version: 202611262204.1
+Depends: libc
+License: MIT
+Section: net
+Architecture: all
+Installed-Size: 3798623
+Filename: v2ray-geosite_202611262204.1_all.ipk
+Size: 3798785
+SHA256sum: d47e3515f301494a7167026f5b959ee6fc9acaf47304c55d2710a97ca9bb568e
+Description:  Geosite List for V2Ray
+
+Package: v2ray-plugin
+Version: 5.57.0-1
+Depends: libc, ca-bundle
+License: MIT
+Section: net
+Architecture: aarch64_cortex-a53
+Installed-Size: 6287792
+Filename: v2ray-plugin_5.57.0-1_aarch64_cortex-a53.ipk
+Size: 6275377
+SHA256sum: 8c043113ba94063dde8cf4a7816e22e673df126e11d530e7b56be4d76d0d7830
+Description:  SIP003 plugin for shadowsocks, based on v2ray
+
+Package: xray-core
+Version: 26.11.9-1
+Depends: libc, ca-bundle
+License: MPL-2.0
+Section: net
+Architecture: aarch64_cortex-a53
+Installed-Size: 11025906
+Filename: xray-core_26.11.9-1_aarch64_cortex-a53.ipk
+Size: 11003981
+SHA256sum: eed1d86ae8d7a7a7779b7ca3fe0102eb3ecc52ab1106092a24cf1a50b0964fbb
+Description:  Xray, Penetrates Everything. It helps you to build your own computer network.
+ It secures your network connections and thus protects your privacy.
+
+Package: xray-plugin
+Version: 1.8.24-1
+Depends: libc, ca-bundle
+License: MIT
+Section: net
+Architecture: aarch64_cortex-a53
+Installed-Size: 7019229
+Filename: xray-plugin_1.8.24-1_aarch64_cortex-a53.ipk
+Size: 7005027
+SHA256sum: 0036ad7795382cad9890f1611f3ff7b8638eef622d521226d96bd747fb014e74
+Description:  SIP003 plugin for Shadowsocks, based on Xray
+

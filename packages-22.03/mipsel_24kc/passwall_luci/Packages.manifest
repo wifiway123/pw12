@@ -1,0 +1,29 @@
+Package: luci-app-passwall
+Version: 26.12.1
+Depends: libc, coreutils, coreutils-base64, coreutils-nohup, coreutils-timeout, curl, chinadns-ng, dns2socks, dnsmasq-full, ip-full, libuci-lua, lua, luci-compat, luci-lib-jsonc, microsocks, resolveip, tcping, lyaml
+Source: feeds/passwall_luci/luci-app-passwall
+SourceName: luci-app-passwall
+Section: luci
+SourceDateEpoch: 1796137769
+Maintainer: OpenWrt LuCI community
+Architecture: all
+Installed-Size: 877949
+Filename: luci-app-passwall_26.12.1_all.ipk
+Size: 878195
+SHA256sum: ba725d3a1334d61ec659129d614720f414840736187757aaf1df5eca11ba5ad5
+Description:  LuCI support for PassWall
+
+Package: luci-i18n-passwall-zh-cn
+Version: 26.12.1
+Depends: libc, luci-app-passwall
+Source: feeds/passwall_luci/luci-app-passwall
+SourceName: luci-i18n-passwall-zh-cn
+Section: luci
+SourceDateEpoch: 1796137769
+Architecture: all
+Installed-Size: 16861
+Filename: luci-i18n-passwall-zh-cn_26.12.1_all.ipk
+Size: 17688
+SHA256sum: c86f3c08b3337eb6bda479de8c48fb01ff9af19fe84a1d051ad12172cb2ef985
+Description:  Translation for luci-app-passwall - 简体中文 (Chinese Simplified)
+

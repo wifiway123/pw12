@@ -1,0 +1,57 @@
+Package: luci-app-passwall2
+Version: 26.12.1
+Depends: libc, coreutils, coreutils-base64, coreutils-nohup, coreutils-timeout, curl, ip-full, libuci-lua, lua, luci-compat, luci-lib-jsonc, lyaml, resolveip, tcping, geoview, v2ray-geoip, v2ray-geosite, unzip
+Source: feeds/passwall2/luci-app-passwall2
+SourceName: luci-app-passwall2
+Section: luci
+SourceDateEpoch: 1796137838
+Maintainer: OpenWrt LuCI community
+Architecture: all
+Installed-Size: 383826
+Filename: luci-app-passwall2_26.12.1_all.ipk
+Size: 384773
+SHA256sum: f1d740f705d73709dc3a0cee6b5f0a484931a919788dc1aea9522fd927369477
+Description:  LuCI support for PassWall 2
+
+Package: luci-i18n-passwall2-ru
+Version: 26.12.1
+Depends: libc, luci-app-passwall2
+Source: feeds/passwall2/luci-app-passwall2
+SourceName: luci-i18n-passwall2-ru
+Section: luci
+SourceDateEpoch: 1796137838
+Architecture: all
+Installed-Size: 25370
+Filename: luci-i18n-passwall2-ru_26.12.1_all.ipk
+Size: 26147
+SHA256sum: 62ce85e05fdd95078944701dc0a006bb73856203efdeec2f92d3e349ac91268d
+Description:  Translation for luci-app-passwall2 - Русский (Russian)
+
+Package: luci-i18n-passwall2-zh-cn
+Version: 26.12.1
+Depends: libc, luci-app-passwall2
+Source: feeds/passwall2/luci-app-passwall2
+SourceName: luci-i18n-passwall2-zh-cn
+Section: luci
+SourceDateEpoch: 1796137838
+Architecture: all
+Installed-Size: 21029
+Filename: luci-i18n-passwall2-zh-cn_26.12.1_all.ipk
+Size: 21842
+SHA256sum: bf2a63daba83102634a742a6805bbf220256a45fdf1fdad1145ef570c9b01f38
+Description:  Translation for luci-app-passwall2 - 简体中文 (Chinese Simplified)
+
+Package: luci-i18n-passwall2-zh-tw
+Version: 26.12.1
+Depends: libc, luci-app-passwall2
+Source: feeds/passwall2/luci-app-passwall2
+SourceName: luci-i18n-passwall2-zh-tw
+Section: luci
+SourceDateEpoch: 1796137838
+Architecture: all
+Installed-Size: 21302
+Filename: luci-i18n-passwall2-zh-tw_26.12.1_all.ipk
+Size: 22111
+SHA256sum: f55407604fae909ae4ec8a936f949f0116933db278690c3dfcdfb6b17e8031c2
+Description:  Translation for luci-app-passwall2 - 繁體中文 (Chinese Traditional)
+

@@ -1,0 +1,44 @@
+Package: luci-app-passwall2
+Version: 26.12.1
+Depends: libc, coreutils, coreutils-base64, coreutils-nohup, coreutils-timeout, curl, ip-full, libuci-lua, lua, luci-compat, luci-lib-jsonc, lyaml, resolveip, tcping, geoview, v2ray-geoip, v2ray-geosite, unzip, luci-lua-runtime
+Section: luci
+Architecture: all
+Installed-Size: 383826
+Filename: luci-app-passwall2_26.12.1_all.ipk
+Size: 384779
+SHA256sum: cf02cf497bed725caff62bbf3643ecb29f39db46e6fcd6897eb0ed1c95c25150
+Description:  LuCI support for PassWall 2
+
+Package: luci-i18n-passwall2-ru
+Version: 26.12.1
+Depends: libc, luci-app-passwall2
+Section: luci
+Architecture: all
+Installed-Size: 25370
+Filename: luci-i18n-passwall2-ru_26.12.1_all.ipk
+Size: 26074
+SHA256sum: 46ae5a672345b3c35e665a4625d1d4b4090da3ca3914699ac68879c6e0514681
+Description:  Translation for luci-app-passwall2 - Русский (Russian)
+
+Package: luci-i18n-passwall2-zh-cn
+Version: 26.12.1
+Depends: libc, luci-app-passwall2
+Section: luci
+Architecture: all
+Installed-Size: 21029
+Filename: luci-i18n-passwall2-zh-cn_26.12.1_all.ipk
+Size: 21772
+SHA256sum: f508e02a2541f20b582ecee4a73dc104d3d278d929f871801ad661c93f06dee4
+Description:  Translation for luci-app-passwall2 - 简体中文 (Chinese Simplified)
+
+Package: luci-i18n-passwall2-zh-tw
+Version: 26.12.1
+Depends: libc, luci-app-passwall2
+Section: luci
+Architecture: all
+Installed-Size: 21302
+Filename: luci-i18n-passwall2-zh-tw_26.12.1_all.ipk
+Size: 22040
+SHA256sum: aa8663f2c4f840501c261b0ca7ae88186117d276577f1df21f9325628742181f
+Description:  Translation for luci-app-passwall2 - 繁體中文 (Chinese Traditional)
+
