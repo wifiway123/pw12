@@ -1,0 +1,57 @@
+Package: luci-app-passwall2
+Version: 26.12.1
+Depends: libc, coreutils, coreutils-base64, coreutils-nohup, coreutils-timeout, curl, ip-full, libuci-lua, lua, luci-compat, luci-lib-jsonc, lyaml, resolveip, tcping, geoview, v2ray-geoip, v2ray-geosite, unzip, luci-lua-runtime
+Source: feeds/passwall2/luci-app-passwall2
+SourceName: luci-app-passwall2
+Section: luci
+SourceDateEpoch: 1797068041
+Maintainer: OpenWrt LuCI community
+Architecture: all
+Installed-Size: 384654
+Filename: luci-app-passwall2_26.12.1_all.ipk
+Size: 385443
+SHA256sum: 9999ec1350d5198605a7ba9428ee5293091ed203bf781ffba87bc46a21c42e9a
+Description:  LuCI support for PassWall 2
+
+Package: luci-i18n-passwall2-ru
+Version: 26.12.1
+Depends: libc, luci-app-passwall2
+Source: feeds/passwall2/luci-app-passwall2
+SourceName: luci-i18n-passwall2-ru
+Section: luci
+SourceDateEpoch: 1797068041
+Architecture: all
+Installed-Size: 25609
+Filename: luci-i18n-passwall2-ru_26.12.1_all.ipk
+Size: 26319
+SHA256sum: 01ec0d7ee0c9418c1c6ef43cc2ac460fc33a81a02b41fcd354aa1ec7f929344b
+Description:  Translation for luci-app-passwall2 - Русский (Russian)
+
+Package: luci-i18n-passwall2-zh-cn
+Version: 26.12.1
+Depends: libc, luci-app-passwall2
+Source: feeds/passwall2/luci-app-passwall2
+SourceName: luci-i18n-passwall2-zh-cn
+Section: luci
+SourceDateEpoch: 1797068041
+Architecture: all
+Installed-Size: 21149
+Filename: luci-i18n-passwall2-zh-cn_26.12.1_all.ipk
+Size: 21883
+SHA256sum: cf7e51770c240598095d64b44c1108b7a93c038e5c86795b3f34a0d3f0d8e811
+Description:  Translation for luci-app-passwall2 - 简体中文 (Chinese Simplified)
+
+Package: luci-i18n-passwall2-zh-tw
+Version: 26.12.1
+Depends: libc, luci-app-passwall2
+Source: feeds/passwall2/luci-app-passwall2
+SourceName: luci-i18n-passwall2-zh-tw
+Section: luci
+SourceDateEpoch: 1797068041
+Architecture: all
+Installed-Size: 21450
+Filename: luci-i18n-passwall2-zh-tw_26.12.1_all.ipk
+Size: 22189
+SHA256sum: 7f94c13b844b83cb4b82c9b83080aa4c82feb394c618cc3a8ff6a1047050c2c0
+Description:  Translation for luci-app-passwall2 - 繁體中文 (Chinese Traditional)
+

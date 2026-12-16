@@ -1,0 +1,260 @@
+Package: chinadns-ng
+Version: 2025.08.09-1
+Depends: libc
+Source: feeds/passwall_packages/chinadns-ng
+SourceName: chinadns-ng
+License: AGPL-3.0-only
+LicenseFiles: LICENSE
+Section: net
+SourceDateEpoch: 1755050199
+Maintainer: sbwml <admin@cooluc.com>
+Architecture: mipsel_24kc
+Installed-Size: 300161
+Filename: chinadns-ng_2025.08.09-1_mipsel_24kc.ipk
+Size: 299458
+SHA256sum: 21863d32e32cc8833cb52b490dc2cc56d0bcec9511e1b5c6576d82e5a979c966
+Description:  ChinaDNS next generation, refactoring with epoll and ipset.
+
+Package: dns2socks
+Version: 2.1-3
+Depends: libc, libpthread
+Source: feeds/passwall_packages/dns2socks
+SourceName: dns2socks
+License: BSD-3-Clause
+Section: net
+SourceDateEpoch: 1792331412
+Maintainer: ghostmaker
+Architecture: mipsel_24kc
+Installed-Size: 10850
+Filename: dns2socks_2.1-3_mipsel_24kc.ipk
+Size: 11636
+SHA256sum: b2349a1dbe0dadd1266a44befd0a3bf6b98bce055bff48aef38fb53e33fb67a0
+Description:  This is a command line utility to resolve DNS requests via
+ a SOCKS tunnel like Tor or a HTTP proxy.
+
+Package: geoview
+Version: 0.2.9-1
+Depends: libc
+Source: feeds/passwall_packages/geoview
+SourceName: geoview
+License: Apache-2.0
+LicenseFiles: LICENSE
+Section: net
+SourceDateEpoch: 1793159362
+Maintainer: snowie2000
+Architecture: mipsel_24kc
+Installed-Size: 3134620
+Filename: geoview_0.2.9-1_mipsel_24kc.ipk
+Size: 3130541
+SHA256sum: b63f937256ba8cccb544c36621b9b107cfe5d5b151da89acfc9f1aa5333f82ce
+Description:  geoview is a handy tool to extract useful information from geo* files.
+
+Package: hysteria
+Version: 2.14.0-1
+Depends: libc, ca-bundle
+Source: feeds/passwall_packages/hysteria
+SourceName: hysteria
+License: MIT
+Section: net
+SourceDateEpoch: 1794727046
+Maintainer: Tianling Shen <cnsztl@immortalwrt.org>
+Architecture: mipsel_24kc
+Installed-Size: 8616573
+Filename: hysteria_2.14.0-1_mipsel_24kc.ipk
+Size: 8607408
+SHA256sum: 568cc325f58c935af61e4db48e40e7a82fdc40a42267376b8c41d669be7b421a
+Description:  Hysteria is a feature-packed network utility optimized for networks
+ of poor quality (e.g. satellite connections, congested public Wi-Fi,
+ connecting from China to servers abroad) powered by a custom version
+ of QUIC protocol.
+
+Package: ipt2socks
+Version: 1.1.4-3
+Depends: libc, libpthread
+Source: feeds/passwall_packages/ipt2socks
+SourceName: ipt2socks
+License: AGPL-3.0
+Section: net
+SourceDateEpoch: 1716035253
+Architecture: mipsel_24kc
+Installed-Size: 24735
+Filename: ipt2socks_1.1.4-3_mipsel_24kc.ipk
+Size: 25472
+SHA256sum: b05f0e74cbb6d1077fb3c990e1d65f0a31276626f4fef073b9d7e794afa03edf
+Description:  Utility for converting iptables (redirect/tproxy) to socks5.
+
+Package: microsocks
+Version: 1.0.5-2
+Depends: libc, libpthread
+Source: feeds/passwall_packages/microsocks
+SourceName: microsocks
+License: MIT
+LicenseFiles: COPYING
+Section: net
+SourceDateEpoch: 1793363191
+Maintainer: lean
+Architecture: mipsel_24kc
+Installed-Size: 5120
+Filename: microsocks_1.0.5-2_mipsel_24kc.ipk
+Size: 5929
+SHA256sum: 25da77af821c0633375f71e4084e054cdcaafb0f3a64e43451fe6adb7d96d57c
+Description:  A SOCKS5 service that you can run on your remote boxes to tunnel connections
+ through them, if for some reason SSH doesn't cut it for you.
+ This version supports forwarding rules.
+
+Package: naiveproxy
+Version: 154.0.8037.49-5
+Depends: libc, libatomic1
+Source: feeds/passwall_packages/naiveproxy
+SourceName: naiveproxy
+License: BSD 3-Clause
+LicenseFiles: LICENSE
+Section: net
+SourceDateEpoch: 1792734634
+Maintainer: sbwml <admin@cooluc.com>
+Architecture: mipsel_24kc
+Installed-Size: 4612741
+Filename: naiveproxy_154.0.8037.49-5_mipsel_24kc.ipk
+Size: 4600829
+SHA256sum: 2d2aa5f55db4d7439f6cdceac35efdaa99b49400b2afab648aae4df0388f947c
+Description:  NaïveProxy uses Chrome's network stack to camouflage traffic with strong
+ censorship resistance and low detectability. Reusing Chrome's stack also
+ ensures best practices in performance and security.
+
+Package: simple-obfs-client
+Version: 0.0.5-3
+Depends: libc, libpthread, libev
+Provides: simple-obfs
+Source: feeds/passwall_packages/simple-obfs
+SourceName: simple-obfs-client
+License: GPL-3.0-or-later
+LicenseFiles: LICENSE
+Section: net
+SourceDateEpoch: 1754489965
+Maintainer: Jian Chang <aa65535@live.com>
+Architecture: mipsel_24kc
+Installed-Size: 24262
+Filename: simple-obfs-client_0.0.5-3_mipsel_24kc.ipk
+Size: 25030
+SHA256sum: d7153d2105f5601404b075fa2f1ef4e65a51a5ff2d10fee4f6566c6a970387c5
+Description:  Simple-obfs is a simple obfusacting tool, designed as plugin server of shadowsocks.
+
+Package: simple-obfs-server
+Version: 0.0.5-3
+Depends: libc, libpthread, libev
+Source: feeds/passwall_packages/simple-obfs
+SourceName: simple-obfs-server
+License: GPL-3.0-or-later
+LicenseFiles: LICENSE
+Section: net
+SourceDateEpoch: 1754489965
+Maintainer: Jian Chang <aa65535@live.com>
+Architecture: mipsel_24kc
+Installed-Size: 26093
+Filename: simple-obfs-server_0.0.5-3_mipsel_24kc.ipk
+Size: 26878
+SHA256sum: 1adf5de873a12b7702b31e24809b50855bf2b6250fbabaa0cfd9516cdb46c62a
+Description:  Simple-obfs is a simple obfusacting tool, designed as plugin server of shadowsocks.
+
+Package: tcping
+Version: 0.3-1
+Depends: libc
+Source: feeds/passwall_packages/tcping
+SourceName: tcping
+License: GPL-2.0-only
+LicenseFiles: license.txt
+Section: net
+SourceDateEpoch: 1754734070
+Architecture: mipsel_24kc
+Installed-Size: 3896
+Filename: tcping_0.3-1_mipsel_24kc.ipk
+Size: 4597
+SHA256sum: 199cb83119de802af2d4ebdeb3f27f35aac543798186145fb2e06ff5430b9f0d
+Description:  tcping measures the latency of a tcp-connection
+
+Package: v2ray-geoip
+Version: 202612100020.1
+Depends: libc
+Source: feeds/passwall_packages/v2ray-geodata
+SourceName: v2ray-geoip
+License: CC-BY-SA-4.0
+LicenseFiles: LICENSE
+Section: net
+SourceDateEpoch: 1796966357
+Maintainer: Tianling Shen <cnsztl@immortalwrt.org>
+Architecture: all
+Installed-Size: 3668539
+Filename: v2ray-geoip_202612100020.1_all.ipk
+Size: 3427512
+SHA256sum: e0da57dbac5af6bb252dfeaaf1958e7e6ab6eeae6b2fd65291baf7aa3bda9a69
+Description:  GeoIP List for V2Ray
+
+Package: v2ray-geosite
+Version: 202612102204.1
+Depends: libc
+Source: feeds/passwall_packages/v2ray-geodata
+SourceName: v2ray-geosite
+License: MIT
+LicenseFiles: LICENSE
+Section: net
+SourceDateEpoch: 1796966357
+Maintainer: Tianling Shen <cnsztl@immortalwrt.org>
+Architecture: all
+Installed-Size: 3854549
+Filename: v2ray-geosite_202612102204.1_all.ipk
+Size: 3854147
+SHA256sum: 13c57f6d960087b6dfd5112e054e7314bee182e3b6debcd825c1ea925b3319e5
+Description:  Geosite List for V2Ray
+
+Package: v2ray-plugin
+Version: 5.57.0-1
+Depends: libc, ca-bundle
+Source: feeds/passwall_packages/v2ray-plugin
+SourceName: v2ray-plugin
+License: MIT
+LicenseFiles: LICENSE
+Section: net
+SourceDateEpoch: 1795967902
+Maintainer: madeye <max.c.lv@gmail.com>
+Architecture: mipsel_24kc
+Installed-Size: 6345735
+Filename: v2ray-plugin_5.57.0-1_mipsel_24kc.ipk
+Size: 6339065
+SHA256sum: 06d3f32ad10fef2bd8c94305a2ea0fd7f4717510dc84aafa4d13491e4ce3e592
+Description:  SIP003 plugin for shadowsocks, based on v2ray
+
+Package: xray-core
+Version: 26.11.9-1
+Depends: libc, ca-bundle
+Source: feeds/passwall_packages/xray-core
+SourceName: xray-core
+License: MPL-2.0
+LicenseFiles: LICENSE
+Section: net
+SourceDateEpoch: 1794208038
+Maintainer: Tianling Shen <cnsztl@immortalwrt.org>
+Architecture: mipsel_24kc
+Installed-Size: 10971041
+Filename: xray-core_26.11.9-1_mipsel_24kc.ipk
+Size: 10960751
+SHA256sum: 62e81f5faef166d0451272729091bdab0f9e148aad83fa9e7b3c60ddfc73f35a
+Description:  Xray, Penetrates Everything. It helps you to build your own computer network.
+ It secures your network connections and thus protects your privacy.
+
+Package: xray-plugin
+Version: 1.8.24-1
+Depends: libc, ca-bundle
+Source: feeds/passwall_packages/xray-plugin
+SourceName: xray-plugin
+License: MIT
+LicenseFiles: LICENSE
+Section: net
+SourceDateEpoch: 1771732515
+Maintainer: Tianling Shen <cnsztl@immortalwrt.org>
+Architecture: mipsel_24kc
+Installed-Size: 7084766
+Filename: xray-plugin_1.8.24-1_mipsel_24kc.ipk
+Size: 7077406
+SHA256sum: 3d36a492dc9dd35a3c51f55fd82e9b00f50dcec23f37d1239915f722cd488b9a
+Description:  SIP003 plugin for Shadowsocks, based on Xray
+
