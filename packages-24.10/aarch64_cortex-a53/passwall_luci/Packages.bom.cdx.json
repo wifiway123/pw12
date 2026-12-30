@@ -1,0 +1,1 @@
+{"version":1,"specVersion":"1.4","metadata":{"timestamp":"2026-12-28T09:31:49Z"},"serialNumber":"urn:uuid:36180ca9-4457-4d03-af1a-6062b6dd783c","bomFormat":"CycloneDX","components":[{"version":"26.12.26","type":"application","name":"luci-app-passwall"},{"version":"26.12.26","type":"application","name":"luci-i18n-passwall-zh-cn"}]}
